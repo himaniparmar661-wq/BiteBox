@@ -5,10 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bitebox</title>
     <link rel="stylesheet" href="assets/cs/css/cart.css">
+    <link rel="stylesheet" href="assets/cs/css/bitebox.css">
+    <link rel="icon" href="assets/images/BiteBox-logo.png">
 </head>
 <body>
 
-    <nav>
+    <header>
+        <nav>
             <a href="index.html">Home</a>
             |
             <a href="menu.html">Menu</a>
@@ -16,12 +19,13 @@
             <a href="about.html">About</a>
             |
             <a href="contact.html">Contact</a>
- 
+
             <a href="cart.html">
-                <img src="assets/images/shopping-cart.png" alt="Cart Icon" width="25" 
+                <img src="assets/images/shopping-cart.png" alt="Cart Icon" width="25"
                 height="25">
             </a>
         </nav>
+    </header>
 
     <section id="cart-hero">
         <div class="hero-content">
@@ -38,7 +42,9 @@
         </div>
     </section>
 
+    <div id="cart-details">
     <section id="shopping-cart">
+        <div class="cart-table-wrap">
         <table>
             <thead>
                 <tr>
@@ -50,7 +56,7 @@
                 </tr>
             </thead>
 
-            <tbody>
+            <tbody id="cart-items-body">
                 <tr>
                     <td>
                         <div>
@@ -124,24 +130,33 @@
             </tr>
             </tbody>
         </table>
+        </div>
     </section>
 
     <aside id="order-summary">
     <h2>Order Summary</h2>
-  
-    <p> <span>Subtotal (3 Items)</span> <span>₹826.00</span> </p>
-  
-    <p> <span>Delivery Charges</span> <span>₹40.00</span> </p>
-  
-    <p> <span>Packaging Charges</span> <span>₹20.00</span> </p>
-  
+
+    <p class="summary-row"><span>Items</span> <span id="summary-items">0 Items</span></p>
+    <p class="summary-row"><span>Subtotal</span> <span id="summary-subtotal">₹0</span></p>
+    <p class="summary-row discount" id="summary-discount-row" style="display:none"><span>Discount (BITE20)</span> <span id="summary-discount">-₹0</span></p>
+    <p class="summary-row"><span>Delivery Charges</span> <span id="summary-delivery">FREE</span></p>
+    <p class="summary-row"><span>Packaging Charges</span> <span id="summary-packaging">₹20</span></p>
+
+    <p class="free-delivery warn" id="free-delivery-note">Add ₹499 more for free delivery</p>
+
     <hr>
-    <h3> <span>Total Amount</span> <span>₹886.00</span> </h3>
-  
-    <button type="button"> Proceed to Checkout </button>
-    <p> <img src="assets/icons/shield.png" width="18" height="18">
+    <h3> <span>Total Amount</span> <span id="summary-total">₹0</span> </h3>
+
+    <div class="promo-row">
+        <input type="text" id="cart-promo-input" placeholder="Promo code">
+        <button type="button" id="cart-promo-apply">Apply</button>
+    </div>
+
+    <button type="button" class="checkout-btn-page"> Proceed to Checkout </button>
+    <p class="secure-note"> <img src="assets/icons/shield.png" width="18" height="18">
     Secure Checkout </p>
 </aside>
+</div>
 
 <section id="cart-actions">
  
@@ -150,13 +165,14 @@
         Continue Shopping
     </a>
  
-    <button type="button">
-      
+    <button type="button" id="clear-cart-btn">
+
         <img src="assets/icons/deleteicon.png" width="18" height="18">  Clear Cart
-      
+
     </button>
- 
+
 </section>
 
+<script src="assets/js/bitebox.js"></script>
 </body>
 </html>

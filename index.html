@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox</title>
-    <link rel="stylesheet" href="assets/cs/css/index.css"> 
+    <link rel="stylesheet" href="assets/cs/css/bitebox.css">
+    <link rel="icon" href="assets/images/BiteBox-logo.png">
 </head>
 <body>
   <header>
@@ -12,10 +13,10 @@
       <img src="assets/images/BiteBox-logo.png" alt="BiteBox logo" width="150">
       <ul>
         <li> <a href="index.html">Home</a></li>
-        <li> <a href="menu.html">menu</a></li>
-        <li> <a href="about.html">about</a></li>
-        <li> <a href="contact.html">contact</a></li>
-        <li> <a href="login.html">login</a></li>
+        <li> <a href="menu.html">Menu</a></li>
+        <li> <a href="about.html">About</a></li>
+        <li> <a href="contact.html">Contact</a></li>
+        <li> <a href="login.html">Login</a></li>
         <li><a href="cart.html">
             <img src="assets/images/shopping-cart.png" alt="shpping cart" width="40">
         </a></li>
@@ -31,9 +32,10 @@
         •
         <em>Fast Delivery</em>
     </p>
-    <a href="menu.html">Order Now</a>
-
-    <a href="menu.html">Explore Menu</a>
+    <div class="hero-buttons">
+      <a href="menu.html" class="btn-primary">Order Now</a>
+      <a href="menu.html" class="btn-secondary">Explore Menu</a>
+    </div>
     
   </section>
 
@@ -68,7 +70,7 @@
 
     <h2>About BiteBox</h2>
 
-    <p>
+    <p class="about-blurb">
         BiteBox is Your One-stop destination for delicious meals prepared using fresh ingredients and delivered quickly to your doorstep.
     </p>
   </section>  
@@ -82,8 +84,9 @@
                 <p>
                     Loaded with fresh vegetables and mozzarella cheese.
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐ </span> <small>(126)</small></p>
-                <p> <strong> ₹249 </strong></p>
+                <p class="rating"> <span>★★★★★ </span> <small>(126)</small></p>
+                <p class="price"> ₹249 </p>
+                <button class="add-to-cart" data-name="Cheese Pizza" data-price="249" data-img="assets/images/pizza.jpg">Add to Cart</button>
             </article>
 
             <article class="dish-card">
@@ -92,8 +95,9 @@
                 <p>
                     Crispy chicken patty served with fresh lettuce and cheese.
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐ </span> <small> (99)</small> </p>
-                <p> <strong>₹199</strong> </p>
+                <p class="rating"> <span>★★★★★ </span> <small> (99)</small> </p>
+                <p class="price">₹199</p>
+                <button class="add-to-cart" data-name="Chicken Burger" data-price="199" data-img="assets/images/burger.jpg">Add to Cart</button>
           </article>
 
           <article class="dish-card">
@@ -102,18 +106,20 @@
                 <p>
                     Creamy white sauce pasta tossed with herbs and fresh vegetables.
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐ </span><small> (76) </small> </p>
-                <p> <strong>₹229</strong></p>
+                <p class="rating"> <span>★★★★★ </span><small> (76) </small> </p>
+                <p class="price">₹229</p>
+                <button class="add-to-cart" data-name="White Sauce Pasta" data-price="229" data-img="assets/images/pasta.jpg">Add to Cart</button>
             </article>
 
             <article class="dish-card">
                 <img src="assets/images/sandwitces.jpg" alt="sandwich" width="220">
-                <h3>Sandwitches</h3>
+                <h3>Sandwich</h3>
                 <p>
-                    Aromatic basmati rice layered with tender chicken and authentic spices.
+                    Grilled sandwich layered with fresh veggies, cheese and mint chutney.
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐ </span><small>(112)</small> </p>
-                <p><strong>₹249</strong></p>
+                <p class="rating"> <span>★★★★★ </span><small>(112)</small> </p>
+                <p class="price">₹249</p>
+                <button class="add-to-cart" data-name="Sandwich" data-price="249" data-img="assets/images/sandwitces.jpg">Add to Cart</button>
             </article>
 
             <article class="dish-card">
@@ -122,8 +128,9 @@
                 <p>
                     Rich chocolate sponge layered with creamy chocolate frosting.
                 </p>
-                <p><span>⭐⭐⭐⭐⭐</span><small>(58)</small> </p>
-                <p> <strong>₹149</strong></p>
+                <p class="rating"><span>★★★★★</span><small>(58)</small> </p>
+                <p class="price">₹149</p>
+                <button class="add-to-cart" data-name="Brownie" data-price="149" data-img="assets/images/brownie.jpg">Add to Cart</button>
             </article>
         </section>
 
@@ -134,8 +141,11 @@
                 <p> Get <strong>20% OFF</strong> on all orders above 
                 <strong>₹499</strong>
                 </p>
-                <p> Use Code: <strong>BITE20</strong> </p>
-                <a href="menu.html"> Order Now </a>
+                <p> Use Code: </p>
+                <p class="offer-code"><strong class="code-text">BITE20</strong>
+                    <button type="button" class="copy-code">Copy Code</button>
+                </p>
+                <a href="menu.html" class="btn-primary"> Order Now </a>
             </div>
  
             <div class="offer-image">
@@ -155,7 +165,7 @@
                 <p> Amazing food and super fast delivery.
                     BiteBox is my go-to place every time!
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐</span> </p>
+                <p class="rating"><span>★★★★★</span> </p>
             </article>
 
           <article class="review-card">
@@ -165,7 +175,7 @@
                                   The food quality is excellent and
                     always fresh. Highly recommended!
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐</span> </p>
+                <p class="rating"><span>★★★★★</span> </p>
             </article>
 
             <article class="review-card">
@@ -176,7 +186,7 @@
                     Great taste, great service and
                     very easy to order. Love it!
                 </p>
-                <p> <span>⭐⭐⭐⭐⭐</span> </p>
+                <p class="rating"><span>★★★★★</span> </p>
             </article>
         </section>
 
@@ -193,10 +203,10 @@
         </div>
     </div>
 
-    <div class="newsletter-form">
-        <input type="email" placeholder="Enter your email">
-        <button> Subscribe </button>
-    </div>
+    <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit"> Subscribe </button>
+    </form>
 
     <div class="newsletter-image">
         <img src="assets/icons/newsletter.png"
@@ -207,11 +217,11 @@
   <section class="Information">
        <h2>Contact Information</h2>
        <p>
-        Phone : +91 9876 43210
+        Phone : +91 98765 43210
         <br>
-        Email : contact@bitebox.combo
+        Email : contact@bitebox.com
         <br>
-        Location : Pune, Maharashtra
+        Location : 123 Food Street, Mumbai, Maharashtra 400001
        </p>
   </section>
 
@@ -282,7 +292,7 @@
     <section>
         <h3>Customer Service</h3>
         <ul>
-            <li>Track Order</li>
+            <li><a href="#" class="track-order">Track Order</a></li>
             <li>FAQs</li>
             <li>Shipping Policy</li>
             <li>Return Policy</li>
@@ -296,7 +306,7 @@
     <section>
         <h3>Contact Us</h3>
         <p>📞 +91 98765 43210</p>
-        <p>✉ support@bitebox.com</p>
+        <p>✉ contact@bitebox.com</p>
         <p>📍 123 Food Street, Mumbai, Maharashtra 400001 </p>
     </section>
 
@@ -315,6 +325,8 @@
     <p> © 2026 BiteBox. All Rights Reserved. </p>
  
 </footer>
+
+<script src="assets/js/bitebox.js"></script>
 </body>
 </html>
 

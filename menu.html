@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BiteBox</title>
-    <link rel="stylesheet" href="assets/cs/css/menu.css">
+    <link rel="stylesheet" href="assets/cs/css/bitebox.css">
+    <link rel="icon" href="assets/images/BiteBox-logo.png">
 </head>
 <body>
 <header>
@@ -28,7 +29,7 @@
     <h1>Explore Our Delicious Menu</h1>
 
     <p>Discover freshly prepared pizzas, burgers, pasta,
-       biryani, desserts and many more delicious dishes
+       sandwiches, desserts and many more delicious dishes
        made with premium ingredients.
     </p>
   </section>
@@ -38,31 +39,31 @@
     <h2 class="section-title">Browse Categories</h2>
 
     <div class="category-list">
-        <article class="category-card">
+        <article class="category-card" data-filter="pizza">
             <img src="assets/images/pizza.jpg" alt="Pizza"   
              width="120" height="120">
             <h3>Pizza</h3>
         </article>
 
-        <article class="category-card">
+        <article class="category-card" data-filter="burger">
             <img src="assets/images/burger.jpg" alt="Burger" 
             width="120" height="120">
             <h3>Burger</h3>
         </article>
 
-                <article class="category-card">
+                <article class="category-card" data-filter="pasta">
             <img src="assets/images/pasta.jpg" width="120" 
             height="120">
             <h3>Pasta</h3>
         </article>
 
-        <article class="category-card">
+        <article class="category-card" data-filter="sandwich">
             <img src="assets/images/sandwitces.jpg" width="120" 
             height="120">
-            <h3>Biryani</h3>
+            <h3>Sandwiches</h3>
         </article>
 
-        <article class="category-card">
+        <article class="category-card" data-filter="dessert">
             <img src="assets/images/brownie.jpg" alt="Desserts" 
              width="120"
              height="120">
@@ -73,77 +74,88 @@
 
 <section id="menu-items" class="menu-items">
    <h2 class="section-title">Our Menu</h2>
+
+   <div class="filter-bar">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="pizza">Pizza</button>
+      <button class="filter-pill" data-filter="burger">Burgers</button>
+      <button class="filter-pill" data-filter="pasta">Pasta</button>
+      <button class="filter-pill" data-filter="sandwich">Sandwiches</button>
+      <button class="filter-pill" data-filter="dessert">Desserts</button>
+   </div>
+
    <div class="menu-grid">
       <!-- Menu Item 1 -->
-       <article class="menu-card">
+       <article class="menu-card" data-category="pizza">
            <img src="assets/images/pizza.jpg"  width="220">
             <h3>Margherita Pizza</h3>
-            <p> ⭐⭐⭐⭐ <small>(120)</small> </p>
-            <p> <strong>₹249</strong></p>
-            <button> Add to Cart </button>
+            <p class="rating"> ★★★★ <small>(120)</small> </p>
+            <p class="price">₹249</p>
+            <button class="add-to-cart" data-name="Margherita Pizza" data-price="249" data-img="assets/images/pizza.jpg">Add to Cart</button>
         </article>
 
         <!-- Menu Item 2 -->
-        <article class="menu-card">
+        <article class="menu-card" data-category="burger">
             <img src="assets/images/burger.jpg" width="220">
             <h3>Cheese Burger</h3>
-            <p>⭐⭐⭐⭐⭐<small>(98)</small></p>
-            <p> <strong> ₹199 </strong> </p>
-               <button> Add to Cart </button>
+            <p class="rating">★★★★★<small>(98)</small></p>
+            <p class="price">₹199</p>
+               <button class="add-to-cart" data-name="Cheese Burger" data-price="199" data-img="assets/images/burger.jpg">Add to Cart</button>
         </article>
 
 
 <!-- Menu Item 3 -->
-        <article class="menu-card">
+        <article class="menu-card" data-category="pasta">
             <img src="assets/images/pasta.jpg" width="220">
             <h3>Creamy Alfredo Pasta</h3>
-            <p>⭐⭐⭐⭐⭐ <small> (85) </small>
+            <p class="rating">★★★★★ <small> (85) </small>
             </p>
-            <p> <strong>₹229</strong> </p>
-            <button> Add to Cart  </button>
+            <p class="price">₹229</p>
+            <button class="add-to-cart" data-name="Creamy Alfredo Pasta" data-price="229" data-img="assets/images/pasta.jpg">Add to Cart</button>
         </article>
 
         
 <!-- Menu Item 4 -->
-        <article class="menu-card">
+        <article class="menu-card" data-category="sides">
             <img src="assets/images/fries.jpg" width="220">
             <h3>Fries</h3>
-            <p> ⭐⭐⭐⭐⭐ <small>(110)</small> </p>
-            <p> <strong>₹279</strong> </p>
-            <button> Add to Cart </button>
+            <p class="rating">★★★★★ <small>(110)</small> </p>
+            <p class="price">₹279</p>
+            <button class="add-to-cart" data-name="Fries" data-price="279" data-img="assets/images/fries.jpg">Add to Cart</button>
         </article>
 
           <!-- Menu Item 5 -->
-        <article class="menu-card">
+        <article class="menu-card" data-category="dessert">
             <img src="assets/images/brownie.jpg" width="220">
             <h3>Brownie</h3>
-            <p> ⭐⭐⭐⭐⭐ <small>(75)</small> </p>
-            <p> <strong>₹149</strong> </p>
-            <button> Add to Cart </button>
+            <p class="rating">★★★★★ <small>(75)</small> </p>
+            <p class="price">₹149</p>
+            <button class="add-to-cart" data-name="Brownie" data-price="149" data-img="assets/images/brownie.jpg">Add to Cart</button>
         </article>
 
 
 <!-- Menu Item 6 -->
-        <article class="menu-card">
+        <article class="menu-card" data-category="sandwich">
             <img src="assets/images/sandwitces.jpg" width="220">
             <h3>Veg Club Sandwich</h3>
-            <p>⭐⭐⭐⭐<small>(60)</small> </p>
-            <p> <strong>₹179</strong> </p>
-            <button> Add to Cart </button>
+            <p class="rating">★★★★<small>(60)</small> </p>
+            <p class="price">₹179</p>
+            <button class="add-to-cart" data-name="Veg Club Sandwich" data-price="179" data-img="assets/images/sandwitces.jpg">Add to Cart</button>
         </article>
 
     </div>
 
 </section>
 
-<section id="offer">
+<section id="offer" class="offer-box">
     <div class="offer-content">
         <h2>Today's Special Offer!</h2>
         <p>Get <strong>20% OFF</strong> on all orders above
         <strong>₹499</strong>
         </p>
-        <p> Use Code: <strong>BITE20</strong> </p>
-        <a href="menu.html"> Order Now </a>
+        <p class="offer-code"><strong class="code-text">BITE20</strong>
+        <button type="button" class="copy-code">Copy Code</button></p>
+        <a href="menu.html" class="btn-primary"> Order Now </a>
     </div>
 
     <div class="offer-image">
@@ -151,9 +163,6 @@
     </div>
 </section>
 
-  
-</body>
-
-    
+<script src="assets/js/bitebox.js"></script>
 </body>
 </html>
