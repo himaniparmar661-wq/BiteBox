@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cardimg{
+            height: "150px";
+            width: "150px";
+        }
+        .card{
+            width: "30%";
+        }
+    </style>
+</head>
+<body>
+    <button onmousemove="alert('Click here')">
+        testbutton
+    </button>
+    <input type="text" name="" id="" onkeydown="alert('keypressed')">
+    <script>
+        const card = document.createElement("div")
+        card.className="card"
+        card.style.background = "lightgreen"
+        card.style.width ="30%"
+
+        const heading = document.createElement("h1")
+        heading.innerText = "welcome to dynamic javascript"
+
+        const img = document.createElement("img")
+        img.className="cardimg"
+        img.style,width="200px"
+        img.style.height="200px"
+        img.src ="https://thumbs.dreamstime.com/b/beautiful-rain-forest-ang-ka-nature-trail-doi-inthanon-national-park-thailand-36703721.jpg"
+
+        const button = document.createElement("button")
+        button.innerText = "Enter"
+
+        card.appendChild(heading)
+        card.appendChild(img)
+        card.appendChild(button)
+        document.body.appendChild(card)
+
+    </script>
+</body>
+</html>

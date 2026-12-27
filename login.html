@@ -50,5 +50,27 @@
     </div>
   </main>
 
+  <script>
+    var email = "user@gmail.com"
+    var password = "user@321"
+    function login() {
+      event.preventDefault()
+      let new_email = document.getElementById("email").value;
+      let new_password = document.getElementById("password").value;
+      // alert("email" + password);
+      console.log(new_email+" "+new_password);
+      if(email==new_email && password==new_password){
+        alert("login succesful")
+        localStorage.setItem("email", email)
+        localStorage.setItem("password", password)
+        window.location.href="userdashboard.html"
+      }
+      else{
+        alert("login failed")
+      }
+     
+      
+    }
+  </script>
 </body>
 </html>

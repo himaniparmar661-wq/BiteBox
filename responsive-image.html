@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image</title>
+    <style>
+        body{
+            text-align: center;
+            background-color: yellow;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h2{
+            margin-top: 30px;
+        }
+        img{
+            width: 80%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .mobile-image{
+            display: none;
+        }
+        @media screen and (max-width:
+        700px) {
+        .desktop-image{
+            display: none;
+        }
+        .mobile-image{
+            display: inline;
+        }
+    }
+    </style>
+</head>
+<body>
+    <h2>Responsive Image</h2>
+
+    <img class="desktop-image" src="https://i.pinimg.com/736x/0e/9d/1c/0e9d1c3b690a4a8ae0c72ffe40eb9aa2.jpg" alt="headphone img">
+
+    <img class="mobile-image" src="https://png.pngtree.com/thumb_back/fh260/background/20220429/pngtree-wireless-headphones-in-gray-placed-on-a-pink-background-banner-photo-image_36191816.jpg" alt="grey headphone img">
+</body>
+</html>

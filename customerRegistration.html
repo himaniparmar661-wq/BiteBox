@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Customer Registration Form</h2>
+        <form id="regis_form" onsubmit="validateform()">
+
+            <div class="formgroup">
+                <label for="Fname">First_Name</label>
+                <input type="text" id="Fname" pattern="^[A-Za-z]{2,}$" required>
+                <div id="err1" class="error"></div>
+            </div>
+
+            <div class="formgroup">
+                <label for="Lname">Last_Name</label>
+                <input type="text" id="Lname" pattern="^[A-Za-z]{2,}$" required disabled>
+                <div id="err2" class="error"></div>
+            </div>
+
+            <div class="formgroup">
+                <label for="email">email</label>
+                <input type="email" id="email" required disabled>
+                <div id="err3" class="error"></div>
+            </div>
+
+            <div class="formgroup">
+                <label for="password">Password</label>
+                <input type="password" id="password" pattern="^(?=.*[a-z])(?=.*[0-9])(?=.*[@#$])(?!.*\s).{8,}$" required disabled>
+                <div id="err4" class="error"></div>
+            </div>
+
+            <div class="formgroup">
+                <label for="Confirmpassword">Confirmpassword</label>
+                <input type="password" id="Confirmpassword" pattern="^?=.*[a-z])(?=.*[0-9])(?=.*[@#$])(?!.*\s).{8,}$" required disabled>
+                <div id="err5" class="error"></div>
+            </div>
+
+            <div class="formgroup">
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        let fname = document.getElementById("Fname");
+        let lname = document.getElementById("Lname");
+        let email = document.getElementById("email");
+        let password = document.getElementById("Password");
+        let Confirmpassword = document.getElementById("Confirmpassword");
+
+        fname.addEventListener("input", function() {
+            if (fname.checkValidity()) {
+                document.getElementById("eer1").innerHTML = "";
+                email.disabled = false;
+            } else {
+                document.getElementById("err1").innerHTML = "your Last is not valid";
+                email.disabled = true;
+            }
+        });
+
+        fname.addEventListener("input", function() {
+            if (fname.checkValidity()) {
+                document.getElementById("eer2").innerHTML = "";
+                email.disabled = false;
+            } else {
+                document.getElementById("err2").innerHTML = "your Last is not valid";
+                email.disabled = true;
+            }
+        });
+
+        fname.addEventListener("input", function() {
+            if (fname.checkValidity()) {
+                document.getElementById("eer3").innerHTML = "";
+                email.disabled = false;
+            } else {
+                document.getElementById("err3").innerHTML = "your Last is not valid";
+                email.disabled = true;
+            }
+        });
+
+        fname.addEventListener("input", function() {
+            if (fname.checkValidity()) {
+                document.getElementById("eer4").innerHTML = "";
+                email.disabled = false;
+            } else {
+                document.getElementById("err4").innerHTML = "your Last is not valid";
+                email.disabled = true;
+            }
+        });
+
+        function validateform() {
+            alert("your form is submitted successfully!");
+        }
+    </script>
+</body>
+</html>
